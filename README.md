@@ -1,4 +1,4 @@
-# httpserver
+# afxdp_perfeval
 
 ISUCON用のutility&コード書き換えツール。
 
