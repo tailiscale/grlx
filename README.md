@@ -1,4 +1,4 @@
-# afxdp_perfeval
+# cptool
 
 ISUCON用のutility&コード書き換えツール。
 
