@@ -1,4 +1,4 @@
-# Glasses_Frame
+# Triangle
 
 ISUCON用のutility&コード書き換えツール。
 
