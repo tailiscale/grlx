@@ -1,4 +1,4 @@
-# Triangle
+# scraper
 
 ISUCON用のutility&コード書き換えツール。
 
