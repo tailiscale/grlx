@@ -1,4 +1,4 @@
-# CHIP8
+# libctrans
 
 ISUCON用のutility&コード書き換えツール。
 
