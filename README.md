@@ -1,4 +1,4 @@
-# Scratch
+# miniature
 
 ISUCON用のutility&コード書き換えツール。
 
