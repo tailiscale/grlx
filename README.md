@@ -1,4 +1,4 @@
-# onigiriproject
+# Lennolaode
 
 ISUCON用のutility&コード書き換えツール。
 
