@@ -1,4 +1,4 @@
-# scraper
+# notaurin
 
 ISUCON用のutility&コード書き換えツール。
 
