@@ -1,4 +1,4 @@
-# notaurin
+# CHIP8
 
 ISUCON用のutility&コード書き換えツール。
 
